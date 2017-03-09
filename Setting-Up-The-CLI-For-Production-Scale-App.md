@@ -1,19 +1,20 @@
-## What: 
+### What: 
 
 - Command-line interface, allows for scaffolding components/services/pipes/modules/etc
 
-Why:
-	• Consistency: multiple developers on one project, file structure, naming conventions
-	• Keeping up with latest standards
-	• Automation of file creation & importing references to modules
-	• Streamlines process of setting up a new project. Webpack & AOT is build in and ready to do work
-	• Develop process easier, refresh project/browser page on save
+### Why:
 
-When: 
-	• NOW
+- Consistency: multiple developers on one project, file structure, naming conventions
+- Keeping up with latest standards
+- Automation of file creation & importing references to modules
+- Streamlines process of setting up a new project. Webpack & AOT is build in and ready to do work
+- Develop process easier, refresh project/browser page on save
 
-How:
-	• Verify you have Node JS and NPM installed locally, and its up to date
+### When: 
+- NOW
+
+### How:
+- Verify you have Node JS and NPM installed locally, and its up to date
 	• Npm install -g @angular-cli (install the tool)
 	• Review Ng new options (https://github.com/angular/angular-cli/wiki/new)
 	• Do dry run (-d) ng new hooraybeer --style=scss --routing
