@@ -1,5 +1,6 @@
-What: 
-	• Command-line interface, allows for scaffolding components/services/pipes/modules/etc
+## What: 
+
+- Command-line interface, allows for scaffolding components/services/pipes/modules/etc
 
 Why:
 	• Consistency: multiple developers on one project, file structure, naming conventions
